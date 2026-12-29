@@ -1,6 +1,6 @@
 # Agent guide
 
-CA Sea Change Atlas: an unofficial successor to California's "Sea the Future" tool. A static Eleventy site with three tools: a Leaflet **map** of live sea-level-rise and flood-hazard layers, a **comparison** of the tools behind them, and **county profiles** rebuilding NOAA's discontinued Coastal County Snapshots for California. Deployed to GitHub Pages at the root of `seachangeatlas.org` (`site/CNAME`). Eleventy's source root is `site/`; root-level files are project docs and tooling, not site source.
+CA Sea Change Atlas: an unofficial successor to California's "Sea the Future" tool. A static Eleventy site with three tools: a Leaflet **map** of live sea-level-rise and flood-hazard layers, a **comparison** of the tools behind them, and **county profiles** rebuilding NOAA's discontinued Coastal County Snapshots for California. Deployed to Cloudflare Workers at the root of `seachangeatlas.org` (`wrangler.jsonc`). Eleventy's source root is `site/`; root-level files are project docs and tooling, not site source.
 
 This file is a map, not a manual. It points at the docs, which are the source of truth.
 

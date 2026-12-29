@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers, static files only. The build runs first (npx eleventy) and writes _site/.
+  "name": "ca-sea-change-atlas",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page"
+  }
+}

@@ -47,7 +47,7 @@ function idsOf(file) {
   return idCache.get(file);
 }
 
-// The built file a URL path resolves to, the way GitHub Pages serves it, or null.
+// The built file a URL path resolves to, the way the host serves it, or null.
 function resolveFile(urlPath) {
   const p = path.join(SITE_DIR, ...urlPath.split("/").filter(Boolean));
   if (!p.startsWith(SITE_DIR)) return null;

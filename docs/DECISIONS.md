@@ -1996,6 +1996,13 @@ The site's data changelog is generated from the committed archive at build time 
 
 Details in [`COUNTY-PROFILES.md`](COUNTY-PROFILES.md#comparing-two-snapshots).
 
+## Hosting
+
+### Cloudflare Workers instead of GitHub Pages
+The site moved from GitHub Pages to Cloudflare Workers static assets on 2026-12-28. It had gone down with Cloudflare error 526 (invalid certificate at the origin) while it was on GitHub Pages behind Cloudflare's proxy. The likely cause is that GitHub could not renew its certificate through the proxy. On Workers, Cloudflare holds both the files and the certificate, so there is no second certificate to expire and the proxy stays on.
+
+`deploy.yml` and `site/CNAME` were GitHub Pages only and are gone. Entries above that mention `deploy.yml` describe the setup of their time; a merge to `main` still publishes the site.
+
 ## Behavior
 
 ### Nominatim: submit only
