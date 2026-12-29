@@ -2,7 +2,7 @@ name: County Profiles refresh
 
 # Checks the sources, recomputes what changed, runs the checks and the build, and, when the data
 # changed, opens a pull request for review. It never pushes to main and never deploys: the repository
-# ruleset requires every change to the default branch to go through a pull request, and deploy.yml
+# ruleset requires every change to the default branch to go through a pull request, and Cloudflare
 # publishes the site when the data PR is merged. The ruleset covers only the default branch, so pushing
 # a `data/*` branch with the GITHUB_TOKEN is allowed. A run with no data changes commits nothing and
 # opens nothing; gate.json is left byte-identical when the gate skips every county.

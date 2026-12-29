@@ -188,7 +188,7 @@ function renderWith(s, diffs, inline, commentCount) {
     "### Runs", "",
     s.runs.map((r) => "- " + r.date + ": [run #" + r.number + ", attempt " + r.attempt + "](" + r.url + "): recomputed " + list(r.recomputed) + "; failed " + list(r.failed) + (r.noData ? " (nothing committed)" : "")).join("\n"),
     "",
-    "Only one data PR is open at a time; a new run adds to this one. Merge with Create a merge commit. `deploy.yml` publishes the site when this merges.",
+    "Only one data PR is open at a time; a new run adds to this one. Merge with Create a merge commit. Cloudflare publishes the site when this merges.",
     "",
     "<!-- county-profiles-data-pr " + JSON.stringify(s) + " -->",
     "",

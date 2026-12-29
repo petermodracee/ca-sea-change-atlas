@@ -2,6 +2,7 @@
 node_modules/
 *.log
 _site/
+.wrangler/
 
 # County Profiles pipeline: raw source downloads (large, never committed)
 scripts/county-profiles/.cache/
