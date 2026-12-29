@@ -1,0 +1,3 @@
+# Cloudflare Workers static-asset redirects, copied to the root of _site/.
+# Resource pages were at /compare/tool/<id>/ until the "tool" to "resource" rename.
+/compare/tool/* /compare/resource/:splat 301
